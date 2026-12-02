@@ -1,0 +1,14 @@
+{
+  "name": "dvizhok-sto",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Сайт автосервиса «Автосервис Движок»",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

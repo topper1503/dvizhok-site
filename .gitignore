@@ -1,0 +1,7 @@
+# зависимости
+node_modules/
+
+# служебное
+.DS_Store
+Thumbs.db
+*.log

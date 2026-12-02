@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="t">
+  <title id="t">Вентилируемый тормозной диск с суппортом, технический чертёж</title>
+  <defs>
+    <radialGradient id="face" cx="42%" cy="34%" r="72%">
+      <stop offset="0" stop-color="#2b3138"/>
+      <stop offset="0.62" stop-color="#1d2228"/>
+      <stop offset="1" stop-color="#121519"/>
+    </radialGradient>
+    <linearGradient id="cal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff6a33"/>
+      <stop offset="1" stop-color="#d84812"/>
+    </linearGradient>
+    <clipPath id="discClip">
+      <ellipse cx="300" cy="336" rx="206" ry="146"/>
+    </clipPath>
+  </defs>
+
+  <!-- геометрические оси -->
+  <g stroke="#262c33" stroke-width="1">
+    <path d="M300 96v480" stroke-dasharray="2 8"/>
+    <path d="M48 336h504" stroke-dasharray="2 8"/>
+  </g>
+
+  <!-- ротор -->
+  <ellipse cx="300" cy="336" rx="206" ry="146" fill="url(#face)" stroke="#454d57" stroke-width="1.6"/>
+  <ellipse cx="300" cy="336" rx="196" ry="138" fill="none" stroke="#313841" stroke-width="1"/>
+  <ellipse cx="300" cy="336" rx="150" ry="105" fill="none" stroke="#39414a" stroke-width="1"/>
+  <ellipse cx="300" cy="336" rx="120" ry="84" fill="none" stroke="#333a43" stroke-width="1"/>
+
+  <!-- вентиляционные каналы по кромке -->
+  <g stroke="#59616b" stroke-width="1.1" opacity=".55" clip-path="url(#discClip)">
+    <path d="M300 190v-8M395 202l3-8M470 254l6-6M507 336h8M470 418l6 6M395 470l3 8M300 482v8M205 470l-3 8M130 418l-6 6M93 336h-8M130 254l-6-6M205 202l-3-8"/>
+  </g>
+
+  <!-- отверстия -->
+  <g fill="#0b0d10">
+    <g id="h">
+      <ellipse cx="300" cy="240" rx="7" ry="5.2"/>
+      <ellipse cx="352" cy="248" rx="7" ry="5.2"/>
+      <ellipse cx="390" cy="278" rx="7" ry="5.2"/>
+      <ellipse cx="404" cy="336" rx="7" ry="5.2"/>
+      <ellipse cx="390" cy="394" rx="7" ry="5.2"/>
+      <ellipse cx="352" cy="424" rx="7" ry="5.2"/>
+      <ellipse cx="300" cy="432" rx="7" ry="5.2"/>
+      <ellipse cx="248" cy="424" rx="7" ry="5.2"/>
+      <ellipse cx="210" cy="394" rx="7" ry="5.2"/>
+      <ellipse cx="196" cy="336" rx="7" ry="5.2"/>
+      <ellipse cx="210" cy="278" rx="7" ry="5.2"/>
+      <ellipse cx="248" cy="248" rx="7" ry="5.2"/>
+    </g>
+  </g>
+
+  <!-- ступица -->
+  <ellipse cx="300" cy="336" rx="62" ry="44" fill="#23282e" stroke="#4b535d" stroke-width="1.4"/>
+  <ellipse cx="300" cy="336" rx="30" ry="21" fill="#2c323a" stroke="#5a626d" stroke-width="1"/>
+  <g fill="#171b20" stroke="#4b535d">
+    <circle cx="300" cy="362" r="4.4"/>
+    <circle cx="345" cy="349" r="4.4"/>
+    <circle cx="328" cy="311" r="4.4"/>
+    <circle cx="272" cy="311" r="4.4"/>
+    <circle cx="255" cy="349" r="4.4"/>
+  </g>
+
+  <!-- суппорт -->
+  <g transform="rotate(-26 432 258)">
+    <rect x="398" y="228" width="70" height="88" rx="12" fill="url(#cal)" stroke="#a83c10" stroke-width="1"/>
+    <rect x="410" y="240" width="46" height="64" rx="8" fill="#c74a1a" opacity=".55"/>
+    <rect x="398" y="252" width="12" height="40" rx="4" fill="#1a1d22" opacity=".55"/>
+    <circle cx="433" cy="286" r="4" fill="#7d2c0c"/>
+  </g>
+
+  <!-- выноски -->
+  <g stroke="#4a535e" stroke-width="1" fill="none">
+    <path d="M186 232 124 174h-58"/>
+    <path d="M470 388 536 430v58"/>
+    <path d="M300 482v52h-92"/>
+  </g>
+  <g fill="#9aa2ac" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11" letter-spacing="1.4">
+    <text x="20" y="170" text-anchor="start">Ø 280</text>
+    <text x="20" y="186" fill="#5f6873" font-size="9" letter-spacing="1">НАРУЖНИЙ</text>
+    <text x="536" y="500" text-anchor="middle">24 ММ</text>
+    <text x="536" y="516" fill="#5f6873" font-size="9" text-anchor="middle" letter-spacing="1">ТОЛЩИНА</text>
+    <text x="200" y="546" text-anchor="end">ВЕНТ. КАНАЛ</text>
+  </g>
+  <g fill="#ff5a1f">
+    <circle cx="186" cy="232" r="2.6"/>
+    <circle cx="470" cy="388" r="2.6"/>
+    <circle cx="300" cy="482" r="2.6"/>
+  </g>
+
+  <!-- штамп -->
+  <g fill="#5f6873" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" letter-spacing="1.6">
+    <text x="48" y="590">ДИСК · 280 × 24</text>
+    <text x="592" y="590" text-anchor="end" fill="#39414a">ТБ · 03</text>
+  </g>
+</svg>

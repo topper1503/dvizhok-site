@@ -1,0 +1,52 @@
+/* ============================================================
+   Токены. Правятся здесь — весь сайт подхватит.
+   ============================================================ */
+:root {
+  /* поверхности: холодный графит, не чистый серый */
+  --bg: #0b0c0e;
+  --surface: #101215;
+  --surface-2: #171a1f;
+  --surface-3: #1e2228;
+
+  --line: rgba(233, 236, 240, 0.09);
+  --line-2: rgba(233, 236, 240, 0.16);
+
+  --text: #eceef0;
+  --text-2: #a7adb6;
+  --text-3: #7f8791;
+
+  --accent: #ff5a1f;
+  --accent-hi: #ff7040;
+  --accent-ink: #140703;
+  --accent-soft: rgba(255, 90, 31, 0.1);
+  --accent-line: rgba(255, 90, 31, 0.42);
+
+  --ok: #57c98a;
+  --warn: #e8b453;
+
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 14px;
+  --r-xl: 18px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 140ms;
+  --t-mid: 220ms;
+  --t-slow: 420ms;
+
+  --wrap: 1200px;
+  --gutter: 24px;
+  --header-h: 64px;
+
+  --font: "Onest", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+
+  color-scheme: dark;
+}
+
+@media (max-width: 720px) {
+  :root {
+    --gutter: 16px;
+    --header-h: 58px;
+  }
+}
